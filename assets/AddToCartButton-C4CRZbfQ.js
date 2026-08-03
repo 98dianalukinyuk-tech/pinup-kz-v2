@@ -1,0 +1,1 @@
+import{r as e}from"./framework-CXnKph_e.js";var t=e();function n(){return(0,t.jsx)(`button`,{className:`button dark wide`,type:`button`,onClick:()=>window.dispatchEvent(new Event(`pinup:add-to-cart`)),children:`Добавить в корзину`})}export{n as default};
