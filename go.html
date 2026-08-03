@@ -1442,6 +1442,13 @@
                 тенге</span></div>
     </footer>
     <script src="./static.js" defer></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelector('#static-cookie')?.remove();
+            document.querySelector('.footer-link')?.remove();
+            document.body.style.overflow = '';
+        });
+    </script>
 </body>
 
 </html>
